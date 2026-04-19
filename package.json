@@ -1,0 +1,15 @@
+{
+  "name": "github-repo-uploader",
+  "version": "1.0.0",
+  "description": "Create a GitHub repo and upload local files to it",
+  "main": "upload.js",
+  "scripts": {
+    "upload": "node upload.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "19.0.13",
+    "dotenv": "16.4.7",
+    "glob": "10.4.5",
+    "ignore": "7.0.4"
+  }
+}
